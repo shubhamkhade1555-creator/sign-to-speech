@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign → Speech — Gesture Cheat Sheet</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; font-family: "Segoe UI", system-ui, sans-serif;
+    background: radial-gradient(1200px 600px at 50% -10%, #1b2a4a, #0a0e17 60%);
+    color: #e8eef9; padding: 32px 20px 56px;
+  }
+  h1 { text-align: center; font-size: clamp(22px, 4vw, 34px); margin: 0 0 4px; }
+  p.sub { text-align: center; color: #9fb0c8; margin: 0 0 28px; font-size: 15px; }
+  .grid {
+    display: grid; gap: 18px; max-width: 1100px; margin: 0 auto;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  }
+  .card {
+    background: linear-gradient(180deg, #141b2b, #0e1420);
+    border: 1px solid #243049; border-radius: 18px; padding: 20px 16px;
+    text-align: center; box-shadow: 0 8px 30px rgba(0,0,0,.35);
+  }
+  .emoji { font-size: 88px; line-height: 1; margin: 6px 0 12px; }
+  .name { font-size: 15px; color: #8fa3c2; letter-spacing: .04em; text-transform: uppercase; }
+  .says { font-size: 24px; font-weight: 700; color: #4ade80; margin-top: 6px; }
+  .how  { font-size: 13px; color: #aab8cf; margin-top: 10px; min-height: 34px; }
+  footer { text-align:center; color:#6b7b96; margin-top: 30px; font-size: 13px; }
+  .star { color:#fbbf24; }
+</style>
+</head>
+<body>
+  <h1>Sign → Speech · Gesture Cheat Sheet</h1>
+  <p class="sub">Copy each pose with your hand in front of the webcam · hold ~1 sec · it speaks &amp; shows the word</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="emoji">🖐️</div>
+      <div class="name">Open Palm <span class="star">★</span></div>
+      <div class="says">Hello</div>
+      <div class="how">All five fingers spread, palm facing camera.</div>
+    </div>
+    <div class="card">
+      <div class="emoji">👍</div>
+      <div class="name">Thumb Up <span class="star">★</span></div>
+      <div class="says">Yes</div>
+      <div class="how">Fist with thumb pointing up.</div>
+    </div>
+    <div class="card">
+      <div class="emoji">👎</div>
+      <div class="name">Thumb Down <span class="star">★</span></div>
+      <div class="says">No</div>
+      <div class="how">Fist with thumb pointing down.</div>
+    </div>
+    <div class="card">
+      <div class="emoji">✌️</div>
+      <div class="name">Victory <span class="star">★</span></div>
+      <div class="says">Peace</div>
+      <div class="how">Index + middle finger up, in a V.</div>
+    </div>
+    <div class="card">
+      <div class="emoji">🤟</div>
+      <div class="name">I Love You <span class="star">★</span></div>
+      <div class="says">I love you</div>
+      <div class="how">Thumb, index &amp; pinky up; middle + ring down.</div>
+    </div>
+    <div class="card">
+      <div class="emoji">✊</div>
+      <div class="name">Closed Fist</div>
+      <div class="says">Stop</div>
+      <div class="how">All fingers curled into a fist.</div>
+    </div>
+    <div class="card">
+      <div class="emoji">☝️</div>
+      <div class="name">Pointing Up</div>
+      <div class="says">Wait</div>
+      <div class="how">Only the index finger pointing up.</div>
+    </div>
+  </div>
+
+  <footer>★ = the 5 easiest to demo. Lighting + plain background = best detection.</footer>
+</body>
+</html>

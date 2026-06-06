@@ -1,6 +1,6 @@
-# Sign Language → Speech 🖐️→🔊
+# ML Sign-Language System for the Deaf 🖐️→🔊
 
-Real-time webcam hand-gesture recognition that **speaks** the matching word out loud — fully **offline**, **no training**, runs in ~5 minutes of setup.
+Real-time webcam hand-gesture recognition that **speaks** the matching word out loud — fully **offline**, runs in ~5 minutes of setup.
 
 Webcam → **pretrained** MediaPipe Gesture Recognizer → debounce → offline TTS.
 
@@ -8,6 +8,10 @@ Webcam → **pretrained** MediaPipe Gesture Recognizer → debounce → offline 
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0.10-orange)
 ![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)
 ![License](https://img.shields.io/badge/license-MIT-green)
+
+> **Research:** This repo is the lightweight real-time **demo** for the assistive deaf-communication line of work published as *"Intelligent ML Communication System for the Deaf"* — GRENZE Journal of Engineering & Technology, Vol 11, Issue 2, 2025 (paper id 6348). [Read the paper »](https://drive.google.com/file/d/1CjGn9Y4s4CJtCOk4LphN6cvUqnchFq2p/view)
+>
+> *Scope note:* the published system uses a trained **CNN (OpenCV + TensorFlow)** with a haptic vibration-feedback channel for two-way deaf ↔ hearing communication. **This demo** instead uses Google's pretrained MediaPipe gesture recognizer + offline TTS — same problem space, a different (training-free) implementation meant to run instantly.
 
 > The model file (`gesture_recognizer.task`, 8.4 MB) is Google's official release — it is **not** committed to this repo. `download_model.py` fetches it on first run.
 
